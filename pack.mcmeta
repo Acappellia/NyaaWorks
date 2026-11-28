@@ -1,12 +1,12 @@
 {
     "pack": {
         "pack_format": 48,
-        "supported_formats":[
+        "supported_formats": [
             48,
-            107
+            121
         ],
-        "min_format":48,
-        "max_format":107,
+        "min_format": 48,
+        "max_format": 121,
         "description": [
             {
                 "text": "【 NyaaWorks | 喵工坊 】",
@@ -62,6 +62,15 @@
                 "min_format": 107,
                 "max_format": 107,
                 "directory": "overlay_26_2"
+            },
+            {
+                "formats": [
+                    121,
+                    121
+                ],
+                "min_format": 121,
+                "max_format": 121,
+                "directory": "overlay_26_3"
             }
         ]
     }

@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "show_notification": true,
+  "key": {
+    "#": "minecraft:paper"
+  },
+  "pattern": [
+    "## ",
+    "## "
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:firework_star",
+    "components": {
+      "minecraft:item_name": "\"装饰纸张\"",
+      "minecraft:custom_model_data": {
+        "floats": [
+          10093
+        ]
+      },
+      "minecraft:custom_data": "{nw_fur: 1b, nw_fur_id_buildin: 91}",
+      "minecraft:firework_explosion": {
+        "shape": "small_ball",
+        "colors": [
+          16777215
+        ]
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:fireworks",
+          "minecraft:firework_explosion"
+        ]
+      },
+      "minecraft:food": {
+        "saturation": 0.0,
+        "nutrition": 0,
+        "can_always_eat": true,
+        "eat_seconds": 1000000.0
+      }
+    }
+  },
+  "group": "nw:decorative_paper"
+}
