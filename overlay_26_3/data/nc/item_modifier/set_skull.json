@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:fill_player_head",
+      "entity": "this"
+    },
+    {
+      "type": "minecraft:set_attributes",
+      "modifiers": [
+        {
+          "amount": 2,
+          "attribute": "minecraft:armor_toughness",
+          "slot": "head",
+          "operation": "add_value",
+          "id": "nc:skull_player1"
+        },
+        {
+          "amount": 4,
+          "attribute": "minecraft:armor",
+          "slot": "head",
+          "operation": "add_value",
+          "id": "nc:skull_player2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_lore",
+      "lore": [
+        [
+          {
+            "text": "🎨 ",
+            "color": "white",
+            "italic": false
+          },
+          {
+            "text": "已染色",
+            "color": "gray",
+            "italic": false
+          }
+        ]
+      ],
+      "entity": "this",
+      "mode": "append"
+    }
+  ]
+}

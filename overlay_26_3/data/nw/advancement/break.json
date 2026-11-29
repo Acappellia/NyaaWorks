@@ -1,0 +1,22 @@
+{
+    "criteria": {
+        "break_fur_normal": {
+            "trigger": "player_hurt_entity",
+            "conditions": {
+                "entity": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "entity_type": [
+                            "interaction"
+                        ],
+                        "nbt": "{Tags:[\"nw_fur\"]}"
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "nw:player_break"
+    }
+}
